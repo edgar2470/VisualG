@@ -1,2 +1,2 @@
 # VisualG
-Pequenos problemas de cálculos resolvidos (Bhaskara, calculadora, etc)
+Pequenos problemas de cálculos resolvidos (Bhaskara, Fatorial, etc)
